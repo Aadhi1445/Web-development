@@ -14,11 +14,11 @@
 // b = 35;
 // console.log(a + b)
 
-// console.log(add(2,5))
+// // console.log(add(2,5))
 // function add( a, b) {
 //     return a + b
 // }
-// // console.log(add(2,5))
+// console.log(add(2,5))
 
 
 // // function add(a , b) {
@@ -70,3 +70,8 @@
 // const a = 5
 // a = 10
 // console.log(a)
+// const a = 5
+// console.log(a)
+
+
+
