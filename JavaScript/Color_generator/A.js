@@ -14,3 +14,10 @@ const changeColor = ()  => {
     display.style.backgroundColor = colorCode
  }
 changeColor()
+
+
+// let display = document.getElementById('display')
+// let displayColor = document.getElementById('display-color')
+// let d="ttt"
+// // display.innerText="<u>sdfas</u>"
+// display.innerHTML="<p>sadf</p>"

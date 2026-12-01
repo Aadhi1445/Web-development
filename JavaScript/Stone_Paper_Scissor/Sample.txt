@@ -1,0 +1,199 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="g.css">
+</head>
+<body>
+    <h1>S/P/S</h1>
+
+    <p>
+        0 - stone 
+        7 - paper
+        8 - scissors
+    </p>
+    
+    <button onclick="changeColor()">click</button>
+
+    <p id="color-unit"></p>
+
+    <div  id="display"></div>
+
+    <img src="" alt="">
+
+<script src="g.js"></script>
+</body>
+</html> -->
+
+
+<!-- sir code -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="g.css">
+</head>
+<body>
+
+    <h1>R. P. S. Shoottt</h1>
+
+    <h2 id="display">winner</h2>
+
+    <button onclick="shoot('rock')">Rock</button>
+    <button onclick="shoot('paper')">Paper</button>
+    <button onclick="shoot('scissors')">Scissors</button>
+    
+    <script src="g.js"></script>
+    
+</body>
+</html>
+-------------------------------------------------------
+// let colorCodes = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 'a', 'b', 'c', 'd', 'e', 'f']
+// let display = document.getElementById('display')
+// let colorUnit = document.getElementById("color-unit")
+
+// const changeColor = () => {
+    
+//     let colorCode = '#'
+
+//     for (let i = 0; i < 6; i++) {
+//         let randNo = Math.floor(Math.random() * 16)
+//         colorCode += colorCodes[randNo]
+//     }
+
+//     display.style.backgroundColor = colorCode
+//     colorUnit.innerHTML = colorCode   
+// }
+
+
+
+// const computerHands = ['rock', 'paper', 'scissors']
+// let display = document.getElementById("display")
+// const shoot = (hand) => {
+//     let randNo = Math.floor(Math.random() * 3)
+//     let computerHand = computerHands[randNo]
+
+//     if (hand === computerHand) {
+//         display.innerHTML = "Draw"
+//     } else if (
+//         hand === "rock" && computerHand === "scissors" || 
+//         hand === "paper" && computerHand === "rock" || 
+//         hand === "scissors" && computerHand === "paper" 
+//     ) {
+//         display.innerHTML = "You Won"
+//     } else {
+//         display.innerHTML = "Computer Won"
+//     }
+// }
+
+
+//                          sir code
+
+const computerHands = ['rock', 'paper', 'scissors']
+
+let display = document.getElementById("display")
+
+const shoot = (hand) => {
+
+    let randNo = Math.floor(Math.random() * 3)
+    let computerHand = computerHands[randNo]
+
+    if (hand === computerHand) {
+        result = "Draw"
+    } 
+    else if (
+        hand === "rock" && computerHand === "scissors" ||
+        hand === "paper" && computerHand === "rock" ||
+        hand === "scissors" && computerHand === "paper"
+    ) {
+        result = "You Won"
+    } 
+    else {
+        result = "Computer Won"
+    }
+
+    display.innerHTML = `
+        <p>You: ${hand}</p>
+        <p>Computer: ${computerHand}</p>
+        <h3>${result}</h3>
+    `
+}
+------------------------------------------------------
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+h1 {
+    font-size: 42px;
+    color: #00e5ff;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px rgba(0, 229, 255, 0.5);
+}
+
+#display {
+    min-width: 300px;
+    padding: 25px 35px;
+    text-align: center;
+    font-size: 28px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid #00e5ff;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+button {
+    width: 150px;
+    padding: 15px;
+    margin: 8px;
+    border: none;
+    border-radius: 12px;
+    background: #00e5ff;
+    color: #141e30;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 229, 255, 0.4);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+#display {
+    min-width: 300px;
+    min-height: 150px;
+    padding: 25px;
+    text-align: center;
+    line-height: 2;
+}
+
+#display h3 {
+    color: #00e5ff;
+    margin-top: 10px;
+    text-transform: uppercase;
+}

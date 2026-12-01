@@ -1,0 +1,60 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(135deg, #141e30, #243b55);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Heading */
+h1 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+}
+
+/* Button styling */
+button {
+    padding: 15px 35px;
+    margin: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #00c9a7;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #00a88f;
+    transform: scale(1.1);
+}
+
+/* Result display */
+#display {
+    color: #ffcc00;
+    font-size: 25px;
+    margin-top: 35px;
+    padding: 15px;
+}
+
+
+
+
