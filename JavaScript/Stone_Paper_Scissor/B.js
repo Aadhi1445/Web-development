@@ -18,4 +18,4 @@ const shoot = (hand) => {
     }else {
         display.innerHTML = 'Computer Wins'
     }
-}
+}+
