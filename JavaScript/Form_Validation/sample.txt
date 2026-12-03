@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 9px;
+    box-sizing: border-box;
+
+    font-family: sans-serif;
+}
+
+.form-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100vh;
+
+    background-color: whitesmoke;
+}
+
+.form-container form {
+    width: 500px;
+    padding: 20px;
+    display: grid;
+    gap: 10px;
+
+    background-color: white;
+}
+
+.form-container form input {
+    padding: 10px;
+    letter-spacing: 1px;
+}
+
+.form-container form input[type="submit"] {
+    cursor: pointer;
+
+    background-color: black;
+    color: white;
+}
+
+.form-container form input[type="submit"]:hover {
+    background-color: white;
+    color: black;
+}
+
+#message {
+    color: red;
+}
+
+
+
+--------------------------------------
